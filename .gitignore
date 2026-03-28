@@ -1,0 +1,68 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+.ios/Flutter/.last_build_id
+.ios/Flutter/Generated.xcconfig
+.ios/Flutter/ephemeral/
+.ios/Pods/
+.ios/.symlinks/
+.ios/Runner.xcodeproj/xcuserdata/
+.ios/Runner.xcworkspace/xcuserdata/
+
+# Android
+.android/
+*.keystore
+*.jks
+*.apk
+*.aab
+*.ap_
+local.properties
+*.iml
+.gradle
+build/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+vendor/
+*.test
+*.out
+backend/inventory.db
+backend/uploads/
+backend/.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
+*.env.local
+*.env.production
+
+# Debug
+debug-info/
+*.symbols
